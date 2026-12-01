@@ -15,7 +15,9 @@
 
 **[Institute of Knowledge](https://instituteofknowledge.com/):** Islamic Studies Instructor (Sept 2023 to Aug 2026). Weekly teaching that kept me fluent at explaining hard ideas simply.
 
-**[CodePath](https://codepath.org/):** Completed *Foundations of AI Engineering*, a course run in partnership with Anthropic covering AI agent development, prompt engineering, and LLM integration. Currently taking the *AI Open Source Capstone*, covering open source contribution, AI-assisted development in unfamiliar codebases, and evaluating AI tools.
+**[CodePath](https://codepath.org/):** Completed *Foundations of AI Engineering* (run with Anthropic) and the *AI Open Source Capstone*. The capstone was about contributing to unfamiliar codebases with AI in the loop, and it led to my first open source contributions: two merged PRs to [PUDL](https://github.com/catalyst-cooperative/pudl), Catalyst Cooperative's open energy data pipeline ([#5729](https://github.com/catalyst-cooperative/pudl/pull/5729), [#5737](https://github.com/catalyst-cooperative/pudl/pull/5737)).
+- **Learned and applied:** building AI agents and LLM-powered apps, agentic development with Claude Code, prompt and context engineering, designing evals and rubrics for AI tools, human-in-the-loop guardrails for agents, AI-assisted debugging in large unfamiliar codebases, and collaborating with open source maintainers
+- **Built:** a [Claude Code toolkit](https://github.com/Akhan521/AI301-Coursework) of eval-tested skills, hooks, and a headless agent that supports each step of an open source contribution
 
 **Seeking AI/ML and software engineering new grad roles for Winter 2027 and beyond.**
 
@@ -28,7 +30,7 @@
 <br>
 
 **Core**<br>
-`Python` · `PyTorch` · `LLMs / RAG / Fine-Tuning` · `Prompt Engineering` · `LLM Evaluation` · `AI Agents` · `LangChain / LangGraph` · `MCP` · `FastAPI`
+`Python` · `PyTorch` · `LLMs / RAG / Fine-Tuning` · `Prompt Engineering` · `LLM Evaluation` · `AI Agents` · `Claude Code` · `LangChain / LangGraph` · `MCP` · `FastAPI`
 
 **Production & MLOps**<br>
 `Databricks` · `Model Serving` · `Shadow Deployment` · `ML Monitoring` · `MLflow` · `Airflow` · `CI/CD` · `Docker` · `Hugging Face`
