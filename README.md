@@ -1,5 +1,5 @@
 <div>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1a1b27&height=180&section=header&text=Hi%20there,%20I%27m%20Aamir%20Khan%20%F0%9F%91%8B%F0%9F%8F%BC&fontSize=36&fontColor=ffffff&fontAlignY=35&desc=AI%20and%20ML%20Software%20Engineer,%20MS%20CS%20from%20UC%20Riverside&descSize=16&descColor=ffffff&descAlignY=55" width="100%" alt="Aamir Khan, AI and ML software engineer, MS CS from UC Riverside" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1a1b27&height=180&section=header&text=Hi%20there,%20I%27m%20Aamir%20Khan%20%F0%9F%91%8B%F0%9F%8F%BC&fontSize=36&fontColor=ffffff&fontAlignY=35&desc=AI%2FML%20Software%20Engineer%20%7C%20MS%20CS,%20UC%20Riverside&descSize=16&descColor=ffffff&descAlignY=55" width="100%" alt="Aamir Khan, AI/ML software engineer, MS CS from UC Riverside" />
 <p>I like building things with AI and making sure they actually work for the people using them. I just finished my master's in CS at UC Riverside, and I'm looking for new grad roles in AI and software engineering. I'm open to relocating.</p>
 </div>
 
