@@ -36,8 +36,12 @@
 
 <h2 align="center">Featured Projects</h2>
 
-| Project | What it is | Demo |
-|---------|------------|------|
-| **[Snaption](https://github.com/Akhan521/Snaption)** | An image-captioning library you can pip install, built in PyTorch | [Demo](https://github.com/Akhan521/Snaption?tab=readme-ov-file#-demo) |
-| **[GPT From Scratch](https://github.com/Akhan521/GPT-From-Scratch)** | A small GPT written by hand in PyTorch, attention and all | [Demo](https://colab.research.google.com/drive/1pHiw6OKHFPuaUIHw2aJkLGNz1k-cHXLt?usp=sharing) |
-| **[Pixelate](https://github.com/Akhan521/Pixelate)** | A pixel-art editor with colorblindness filters and an AI drawing assistant | [Demo](https://github.com/Akhan521/Pixelate?tab=readme-ov-file#-pixelate-in-action) |
+<div align="center">
+
+| Project | Tech | What it is | Demo |
+|---------|------|------------|------|
+| **[Snaption](https://github.com/Akhan521/Snaption)** | PyTorch, EfficientNet, timm | An image-captioning library you can pip install | [Demo](https://github.com/Akhan521/Snaption?tab=readme-ov-file#-demo) |
+| **[GPT From Scratch](https://github.com/Akhan521/GPT-From-Scratch)** | PyTorch | A small GPT written by hand, attention and all | [Demo](https://colab.research.google.com/drive/1pHiw6OKHFPuaUIHw2aJkLGNz1k-cHXLt?usp=sharing) |
+| **[Pixelate](https://github.com/Akhan521/Pixelate)** | PyQt6, Firebase, OpenAI | A pixel-art editor with colorblindness filters and an AI drawing assistant | [Demo](https://github.com/Akhan521/Pixelate?tab=readme-ov-file#-pixelate-in-action) |
+
+</div>
