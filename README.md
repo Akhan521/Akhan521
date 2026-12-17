@@ -40,6 +40,7 @@
 
 | Project | Tech | What it is | Demo |
 |---------|------|------------|------|
+| **[Claude Code OSS Toolkit](https://github.com/Akhan521/claude-code-oss-toolkit)** | Claude Code, Python, LLM evals | Skills and hooks that check each step of an open source contribution before it gets posted | [Write-up](https://github.com/Akhan521/claude-code-oss-toolkit/blob/main/beat-3-portfolio/technical-writeup.md) |
 | **[Snaption](https://github.com/Akhan521/Snaption)** | PyTorch, EfficientNet, timm | An image-captioning library you can pip install | [Demo](https://github.com/Akhan521/Snaption?tab=readme-ov-file#-demo) |
 | **[GPT From Scratch](https://github.com/Akhan521/GPT-From-Scratch)** | PyTorch | A small GPT written by hand, attention and all | [Demo](https://colab.research.google.com/drive/1pHiw6OKHFPuaUIHw2aJkLGNz1k-cHXLt?usp=sharing) |
 | **[Pixelate](https://github.com/Akhan521/Pixelate)** | PyQt6, Firebase, OpenAI | A pixel-art editor with colorblindness filters and an AI drawing assistant | [Demo](https://github.com/Akhan521/Pixelate?tab=readme-ov-file#-pixelate-in-action) |
