@@ -9,7 +9,7 @@
 - Moved a production model onto MLOps Stacks, our new ML platform. Trying a new model idea is now just a branch, with no changes to shared infrastructure, and every change ships through dev, staging and prod straight from git.
 - Built LLM checks that catch broadcast-standards problems in TV ads, so they get fixed before a network rejects them.
 
-**Open source:** I built a [Claude Code toolkit](https://github.com/Akhan521/claude-code-oss-toolkit) of skills and hooks that checks each step of an open source contribution before anything gets posted. I used it to land two merged PRs in [PUDL](https://github.com/catalyst-cooperative/pudl), an open energy data pipeline ([#5729](https://github.com/catalyst-cooperative/pudl/pull/5729), [#5737](https://github.com/catalyst-cooperative/pudl/pull/5737)). I built it during CodePath's AI Open Source Capstone.
+**Open source:** During CodePath's AI Open Source Capstone, I built a [Claude Code toolkit](https://github.com/Akhan521/claude-code-oss-toolkit) of skills and hooks that checks each step of an open source contribution before anything gets posted. I used it to land two merged PRs in [PUDL](https://github.com/catalyst-cooperative/pudl), an open energy data pipeline ([#5729](https://github.com/catalyst-cooperative/pudl/pull/5729), [#5737](https://github.com/catalyst-cooperative/pudl/pull/5737)).
 
 **[DeepLearning.AI](https://www.deeplearning.ai/):** Testing new AI courses and tools before they launch.
 
